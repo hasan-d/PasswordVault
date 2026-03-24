@@ -35,7 +35,7 @@ A secure, lightweight password manager built with C# and WPF.
 
 ### Build from Source
 ```bash
-git clone https://github.com/yourusername/PasswordVault.git
+git clone https://github.com/hasan-d/PasswordVault.git
 cd PasswordVault
 dotnet build -c Release
 dotnet run
